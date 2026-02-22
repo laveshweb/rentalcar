@@ -39,7 +39,7 @@ const ModelViewer = () => {
                 <Stage environment="city" intensity={0.6}>
                     {/* Putting Model On Stage */}
                     {/* <Monkey/> */}
-                    <Chevrolet/>
+                    {/* <Chevrolet/> */}
                
                 </Stage>
             </Suspense>
