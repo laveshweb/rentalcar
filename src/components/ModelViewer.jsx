@@ -38,7 +38,7 @@ const ModelViewer = () => {
             <Suspense fallback={null}>
                 <Stage environment="city" intensity={0.6}>
                     {/* Putting Model On Stage */}
-                    <Monkey/>
+                    {/* <Monkey/> */}
                     <Chevrolet/>
                
                 </Stage>
